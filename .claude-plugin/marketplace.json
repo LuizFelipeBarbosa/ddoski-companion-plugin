@@ -7,8 +7,8 @@
     {
       "name": "ddoski-companion-plugin",
       "source": ".",
-      "description": "Ddoski's Hackathon Companion -- zero-dependency Python sidekick for the UC Berkeley AI Hackathon 2026.",
-      "version": "1.0.0",
+      "description": "Ddoski's Hackathon Companion -- zero-dependency Python sidekick for the UC Berkeley AI Hackathon 2026. Auto-shows the countdown on every session start.",
+      "version": "1.1.0",
       "license": "MIT",
       "keywords": ["hackathon", "berkeley", "ai", "cli", "fun"]
     }

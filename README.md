@@ -25,6 +25,18 @@ Then reload plugins if prompted, and invoke the skill:
 Claude will also auto-trigger it whenever the conversation is about the
 UC Berkeley AI Hackathon.
 
+## Auto-run on session start
+
+This plugin ships a `SessionStart` hook (`hooks/hooks.json`) that runs the
+countdown automatically at the **start of every Claude Code session** — no
+command needed. The clock's output is injected into context so Ddoski greets you
+with the live time-to-deadline each time you fire up Claude.
+
+Note: this is a global behavior — it runs in **every** project/session until you
+remove it. To turn it off, either uninstall the plugin, or delete
+`hooks/hooks.json` (and `/reload-plugins`). To change *what* runs, edit the
+`command` in `hooks/hooks.json` (e.g. swap `clock` for `hype` or `fortune`).
+
 ## What's inside
 
 | Command | What it does |

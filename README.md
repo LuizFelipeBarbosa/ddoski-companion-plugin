@@ -9,14 +9,20 @@ can install it directly from GitHub.
 
 ## Install
 
-In Claude Code:
+**One line in your terminal** — registers the marketplace and installs the plugin:
+
+```bash
+claude plugin marketplace add LuizFelipeBarbosa/ddoski-companion-plugin && claude plugin install ddoski-companion-plugin@ddoski-marketplace
+```
+
+Already inside Claude Code? Run the two slash commands instead:
 
 ```text
 /plugin marketplace add LuizFelipeBarbosa/ddoski-companion-plugin
 /plugin install ddoski-companion-plugin@ddoski-marketplace
 ```
 
-Then reload plugins if prompted, and invoke the skill:
+Either way, then invoke the skill:
 
 ```text
 /ddoski-companion-plugin:ddoski-companion
@@ -24,6 +30,24 @@ Then reload plugins if prompted, and invoke the skill:
 
 Claude will also auto-trigger it whenever the conversation is about the
 UC Berkeley AI Hackathon.
+
+### Zero-command alternative
+
+Prefer no commands at all? Add this block to `~/.claude/settings.json` — the
+marketplace registers and the plugin auto-installs on the next launch:
+
+```json
+{
+  "extraKnownMarketplaces": {
+    "ddoski-marketplace": {
+      "source": { "source": "github", "repo": "LuizFelipeBarbosa/ddoski-companion-plugin" }
+    }
+  },
+  "enabledPlugins": {
+    "ddoski-companion-plugin@ddoski-marketplace": true
+  }
+}
+```
 
 ## Auto-run on session start
 

@@ -18,14 +18,21 @@ Pure Python 3 standard library, pure ANSI color, runnable the instant you clone 
 
 ## Install as a Claude Code plugin
 
-This repo doubles as a Claude Code plugin + single-plugin marketplace. In Claude Code:
+This repo doubles as a Claude Code plugin + single-plugin marketplace. **One line
+in your terminal:**
+
+```bash
+claude plugin marketplace add LuizFelipeBarbosa/ddoski-companion-plugin && claude plugin install ddoski-companion-plugin@ddoski-marketplace
+```
+
+Already inside Claude Code? Use the two slash commands instead:
 
 ```text
 /plugin marketplace add LuizFelipeBarbosa/ddoski-companion-plugin
 /plugin install ddoski-companion-plugin@ddoski-marketplace
 ```
 
-Then invoke it directly — or just mention the hackathon and Claude auto-triggers it:
+Then invoke it — or just mention the hackathon and Claude auto-triggers it:
 
 ```text
 /ddoski-companion-plugin:ddoski-companion

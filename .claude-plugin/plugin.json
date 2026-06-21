@@ -1,0 +1,11 @@
+{
+  "name": "ddoski-companion-plugin",
+  "description": "Ddoski's Hackathon Companion -- a zero-dependency Python CLI sidekick for the UC Berkeley AI Hackathon 2026.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Luiz Felipe Barbosa"
+  },
+  "homepage": "https://github.com/LuizFelipeBarbosa/ddoski-companion-plugin",
+  "license": "MIT",
+  "keywords": ["hackathon", "berkeley", "ai", "cli", "fun", "ddoski"]
+}

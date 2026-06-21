@@ -16,6 +16,24 @@ Pure Python 3 standard library, pure ANSI color, runnable the instant you clone 
        D  D  O  S  K  I
 ```
 
+## Install as a Claude Code plugin
+
+This repo doubles as a Claude Code plugin + single-plugin marketplace. In Claude Code:
+
+```text
+/plugin marketplace add LuizFelipeBarbosa/ddoski-companion-plugin
+/plugin install ddoski-companion-plugin@ddoski-marketplace
+```
+
+Then invoke it directly — or just mention the hackathon and Claude auto-triggers it:
+
+```text
+/ddoski-companion-plugin:ddoski-companion
+```
+
+Requires **Python 3.8+** (`python3 --version`). No pip, no API keys. Prefer the raw
+CLI instead? `git clone` and skip to **Quick start** below.
+
 ## Quick start
 
 ```bash
